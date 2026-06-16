@@ -1,8 +1,10 @@
 import os
 from groq import Groq
+from dotenv import load_dotenv
 
 # 1. Inisialisasi Klien Groq dengan API Key kamu
-# Kunci rahasia ini menghubungkan laptopmu ke server superkomputer Groq
+# Load Environment Variables
+load_dotenv()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 client = Groq(api_key=GROQ_API_KEY)
 
